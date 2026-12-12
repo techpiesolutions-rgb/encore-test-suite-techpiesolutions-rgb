@@ -1,0 +1,13 @@
+ID,Area,Preconditions,Steps,Expected Result,Priority
+TC01,Guest entry,App is installed and launched,"Tap Continue as Guest","Event catalog loads; no sign-in fields are required",High
+TC02,Category filter,Event catalog is available,"Tap All, Music, Theater, Comedy, Classical, and Sports","All resets the catalog; each category chip shows only events in that category",High
+TC03,Event details,An available event is visible,"Open the event","Title, description, venue, date/time, Standard/VIP breakdown and remaining counts are shown",High
+TC04,Seat limits,Event seat map is available,"Select 11 distinct available seats","Only 10 seats can be selected; an 11th selection is rejected",High
+TC05,Seat conflict,Two sessions share the app state,"Book a seat in one session; open the event in another session","Booked seat is unavailable and cannot be selected",High
+TC06,SAVE10,Standard and VIP seats are available,"Select one Standard and one VIP seat; enter SAVE10; continue to payment","Standard seat receives 10% discount; VIP seat receives no discount",High
+TC07,FIRST20,No booking completed in the session,"Complete a booking using FIRST20","20% is deducted from every seat and FIRST20 is invalid after the first completed booking",High
+TC08,WELCOME15,First booking is already complete,"Enter WELCOME15 on the second booking","15% is deducted from every seat once; WELCOME15 is invalid for later bookings",High
+TC09,Invalid discount,Seats are selected,"Enter an unknown code","Inline invalid-code error appears; checkout is not blocked",Medium
+TC10,Payment,Seats and total are shown,"Tap Pay Now","Processing completes; confirmation shows confirmation number, event, seats, and final paid total",High
+TC11,My Bookings,One or more bookings are complete,"Open My Bookings","Most recent booking appears first with event, seats, total, and confirmation number",High
+TC12,Sold out,All seats on an event are booked,"Return to the event catalog","Event is shown sold out and cannot be opened",High
